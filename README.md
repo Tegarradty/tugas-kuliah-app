@@ -1,5 +1,7 @@
 # Daftar Tugas Kuliah (TypeScript + Vite)
 
+Dibuat oleh Tegar Raditya Islamifasha — Teknik Informatika UIN SGD Bandung.
+
 Aplikasi web sederhana untuk mengelola daftar tugas kuliah.
 Tugas Pertemuan 6 — Pengembangan Aplikasi Web.
 
